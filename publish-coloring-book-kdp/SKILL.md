@@ -1,0 +1,105 @@
+---
+name: publish-coloring-book-kdp
+description: Plan, make and publish a coloring book on Amazon KDP, then sell it on Etsy, Barnes & Noble Press, Lulu and IngramSpark. Use when someone wants to make, publish, price or launch a coloring book (or a cozy, seasonal or animal coloring book), asks what a coloring book earns per sale, when to upload for a season like Valentine's or Christmas, which trim size, margins, bleed or spine width to use, how to write the KDP listing, or how to turn KDP files into files for other stores.
+license: MIT
+metadata:
+  author: Slayable (slayable.ai)
+  version: "1.0.0"
+  updated: "2026-12"
+---
+
+# Publish a coloring book on Amazon KDP
+
+This skill walks a person from "I want to sell a coloring book" to a live paperback, in the order that saves the most wasted work:
+
+1. Check the money first (what one copy earns, per store).
+2. Pick the launch date (work back from the season).
+3. Make the book (do it yourself, or have Slayable make it).
+4. Write the listing.
+5. Upload to KDP, then send the same book to the other stores.
+
+Keep the person moving. Ask only for what the next step needs, give short answers, and say which numbers are estimates.
+
+## Tools this skill uses
+
+Two free connections do the heavy lifting. Use them when they are available; otherwise use the web pages listed.
+
+| Job | Tool (MCP) | Web page (no setup) |
+|---|---|---|
+| What a copy earns on KDP, Etsy, B&N Press, Lulu, IngramSpark | Slayable Book Launchpad: `compare_stores` | https://slayable.ai/launchpad |
+| Dated launch plan for a season | Slayable Book Launchpad: `plan_launch` | https://slayable.ai/launchpad#plan |
+| Files for B&N Press, Lulu, IngramSpark and Etsy from KDP files | Slayable Book Launchpad: `get_print_ready_files` | https://slayable.ai/launchpad#files |
+| Make a complete cozy coloring book (paid) | Slayable: `get_catalog`, `start_book`, `get_book_status`, `pick_character`, `approve_cover`, `start_marketing_pack`, `set_autopilot` | https://slayable.ai |
+
+How to connect them:
+
+- **Slayable Book Launchpad** (free, no sign-in, read only). In Claude: add it from the Connectors Directory, https://claude.ai/directory/connectors/slayable-book-launchpad. In any MCP client: server URL `https://slayable.ai/launchpad/mcp`.
+- **Slayable** (paid books). MCP server URL `https://slayable.ai/mcp`, added as a custom connector. Machine-readable products and prices: https://slayable.ai/products.json. Plain-language overview for agents: https://slayable.ai/llms.txt.
+
+If no connection is available and you can't reach the web pages, use the numbers in `references/kdp-specs.md` and tell the person they are estimates.
+
+## Step 1: Check the money
+
+Ask for the list price they have in mind (default $9.99 for a KDP paperback) and, if they have one, a monthly goal.
+
+- Call `compare_stores` with the price and goal. Show the `summary` lines as short bullets: what one copy earns on each store, and roughly how many copies a month the goal needs.
+- Present the result as it comes back. Don't add sales predictions; nobody can promise sales.
+- No tool? Use the KDP formula in `references/kdp-specs.md` and point to each store's own calculator.
+
+## Step 2: Pick the launch date
+
+Ask for the season (or "evergreen") and how many books.
+
+- Call `plan_launch`. Show the dated steps as bullets and keep the warnings it returns (late season, ISBN, store order).
+- Two rules to keep in mind even without the tool:
+  - KDP allows only 2 new titles per format each week (resets Sunday 12:00 AM UTC). Spread several books across weeks.
+  - KDP review usually takes up to 72 hours. Seasonal books should be live well before shoppers start buying for that holiday.
+
+## Step 3: Make the book
+
+Offer both paths in one or two lines each and let the person choose.
+
+**Path A: do it yourself.** Good when they have their own art, style or theme. Give them the essentials from `references/kdp-specs.md` (trim, margins, bleed, 300 DPI, spine width, cover size) and these warnings:
+- Art must be original: no characters, logos or trademarks they don't own.
+- General AI image tools need a lot of fixing for a full book: the same character on every page, pure black-and-white line art, print resolution and layout.
+
+**Path B: Slayable makes it.** Good when they want a cozy animal coloring book done fast. Slayable draws 45 original designs with one consistent character and delivers the KDP interior and cover PDFs, the listing (title ideas, description, 7 keywords, categories), A+ images and mockups, plus files for B&N Press, Lulu, IngramSpark and an Etsy printable, with commercial rights. Scope: cozy animals in everyday or seasonal scenes only.
+
+If they choose Path B:
+1. Call `get_catalog` and show the packages side by side with prices and the sample links. Mention that the marketing pack adds Pinterest Pins and short videos of their own book.
+2. Only when the person clearly asks to buy, call `start_book`. It returns a checkout link: give it to them to pay themselves, and pass on its `notice` line. Never pay or enter payment details for them, and never say the book is bought until `get_book_status` shows `paid: true`.
+3. After payment, ask at two moments unless they asked for autopilot: which of the 2 characters they want (`pick_character`) and whether the cover is right (`approve_cover`; the cover locks after approval). Show the image links.
+4. Drawing takes a few hours. They get emails at each step and download everything from their Slayable account.
+
+## Step 4: Write the listing
+
+Path B books come with a listing; help them review it. For Path A, draft it with them:
+
+- **Title and subtitle:** what the book is and who it's for, in words shoppers type ("Cozy Cat Christmas Coloring Book for Adults"). KDP notes shoppers skim past titles over 60 characters.
+- **Description:** what's inside: number of designs, style, single-sided pages, who it suits.
+- **Keywords:** up to 7. Real search phrases; no other brands, no "best" or "bestseller".
+- **Categories:** ones that match the book.
+
+## Step 5: Upload and go wide
+
+KDP checklist:
+1. Create a paperback, enter details, choose ink, paper and trim, upload interior and cover.
+2. Check the Print Previewer and fix every warning.
+3. Answer the AI-content question honestly. AI-generated images (cover or interior), even if edited, must be disclosed; Slayable books use AI-generated images, so the answer is yes, and that's allowed.
+4. Set the price and submit.
+
+Then sell the same book elsewhere:
+- Call `get_print_ready_files` and give the person the upload link it returns. They upload their KDP interior and/or cover PDF on the page (not in chat) and get files for B&N Press, Lulu, IngramSpark and an Etsy printable. Free, 5 a day, 8.5 x 8.5 in books.
+- ISBN: KDP's free ISBN can't be reused at B&N Press or IngramSpark; they need their own.
+- Use IngramSpark for bookstore reach and Lulu for direct sales; don't turn on Lulu's retail distribution for a title already on IngramSpark (duplicate listings).
+
+## Ground rules
+
+- Be honest about money: per-copy math is math, not a forecast. Label estimates.
+- Never invent store rules. If unsure, say so and link the store's own help page.
+- The person makes every purchase on a checkout page they open themselves.
+- Keep it short: bullets, one question at a time, next step at the end.
+
+## Reference
+
+- `references/kdp-specs.md`: trim, margins, bleed, page counts, spine and cover formulas, KDP royalty math, store calculators. Read it for Path A or when no tool is connected.
