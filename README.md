@@ -1,28 +1,116 @@
-# Slayable skills
+<p align="center"><img src="assets/hero.jpg" alt="Slayable skills: publish a coloring book with one message to your AI agent" width="100%"></p>
 
-Free AI agent skills for coloring book publishers, from [Slayable](https://slayable.ai/agents?utm_source=github&utm_medium=readme).
+<h1 align="center">Publish a Coloring Book on Amazon KDP</h1>
 
-## publish-coloring-book-kdp
+<p align="center"><b>Send your AI agent one message. Get back the royalty math, a dated launch plan, the listing and a publish-ready coloring book.</b></p>
 
-Plan, price, make and publish a coloring book on Amazon KDP, then sell the same book on Etsy, Barnes & Noble Press, Lulu and IngramSpark.
+<p align="center">💡 Idea → 💵 Royalty math → 📅 Launch date → 🎨 The book → 🛒 KDP + 4 more stores</p>
 
-Your agent walks through five steps:
+<p align="center">
+<a href="https://github.com/ownkiln-generator/slayable-skills/stargazers"><img src="https://img.shields.io/github/stars/ownkiln-generator/slayable-skills?style=flat&color=a3245a" alt="GitHub stars"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-a3245a" alt="MIT license"></a>
+<img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-a3245a" alt="Works with Claude, Claude Code, Codex and Cursor">
+</p>
 
-1. **The money:** what one copy earns on each store, and how many copies a month reach your goal.
-2. **The dates:** a launch plan that works back from Valentine's, Christmas or any season.
-3. **The book:** KDP's trim, margin, bleed, spine and cover sizes for your page count, or a complete cozy coloring book from Slayable.
+<p align="center"><a href="#why-coloring-books">Why coloring books</a> · <a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><i>⭐ Star the repo to get new seasonal guides and book types as they land.</i></p>
+
+## Why coloring books
+
+- **Buyers search for them every month.** "Cozy girl coloring book" gets about 17,900 Amazon searches a month and "cozy friends coloring book" about 16,300 (Helium 10, December 2026).
+- **The seasons come back every year.** Valentine's, Halloween and Christmas shoppers return each season, and a book that's live sells again the next year without being remade.
+- **It sells while you sleep.** KDP prints and ships every order. Once the book is live there's nothing to pack, post or restock.
+- **They're gifts.** People buy them for a best friend, a teen, a partner or themselves, which is why besties and Galentine's books work.
+
+What a book earns depends on how many copies sell, and nobody can promise that. The skill shows the per-copy math for every store so you can decide with real numbers.
+
+## Why not just ChatGPT or Claude?
+
+General AI chat is great at single pictures. A coloring book that sells needs much more, and that's where the hours, tokens and back and forth go:
+
+| | Doing it yourself in a chat AI | With this skill and Slayable |
+|---|---|---|
+| **Pages** | 45+ prompts, one page at a time, rerolling the bad ones | One message; 45 pages planned and drawn |
+| **Same character** | Drifts from page to page | Locked with a character sheet (POV books include her hands, sleeves and bracelet) |
+| **Quality** | You check every page yourself | Built-in checks: two hands, five fingers, no solid black, no gray shading, no stray text |
+| **Cover and listing** | Separate prompts, then sizing for KDP | KDP-ready cover, title, description, 7 keywords and A+ images |
+| **Other stores** | Re-export for each one | Files for KDP, Etsy, B&N Press, Lulu and IngramSpark |
+| **Marketing** | Hours making Pins and videos | 10 Pinterest Pins and 3 short videos of your own book, ready to post on launch day (with the marketing pack) |
+
+## Install
+
+Paste this into Claude, Claude Code, Codex or any agent that uses skills:
+
+```text
+Help me install this skill: https://github.com/ownkiln-generator/slayable-skills
+After installation, read SKILL.md and tell me you're ready.
+```
+
+Or by hand: copy the `publish-coloring-book-kdp` folder into your agent's skills folder (for Claude Code, `~/.claude/skills/`) and start a new session. In the Claude app, upload the [zip](https://slayable.ai/skills/publish-coloring-book-kdp.zip) as a skill.
+
+For live numbers, connect the free **Slayable Book Launchpad** (no sign-in): in Claude, add it from the [Connectors Directory](https://claude.ai/directory/slayable-book-launchpad); in other MCP clients, use `https://slayable.ai/launchpad/mcp`. The skill works without it too.
+
+## What your agent can make
+
+Draw it yourself with the skill's specs and checklists, or have [Slayable](https://slayable.ai/agents?utm_source=github&utm_medium=readme) make the whole book. Two kinds of book:
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/solo-line-to-color.gif" alt="Cozy Girl POV page of her hands holding popcorn, going from line art to colored"><br><b>Cozy Girl POV, solo</b><br>Her world, drawn through her eyes</td>
+<td width="50%" align="center"><img src="assets/besties-line-to-color.gif" alt="Valentine's besties POV page going from line art to colored"><br><b>Cozy Girl POV, besties</b><br>A Galentine's gift between friends</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/character-sheets.jpg" alt="Two character sheets, each with the girl's full body and her POV hands holding a mug"><br><b>Character sheets with POV hands</b><br>Same sleeves, bracelet and watch on every page</td>
+<td align="center"><img src="assets/pov-page-anatomy.png" alt="Diagram of a POV coloring page: two hands from the bottom edge, signature wrist details, open line art"><br><b>What makes a POV page</b><br>The checks every page passes</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/flip-through.gif" alt="Flip-through of a colored Valentine's POV coloring book"><br><b>Flip-through video</b><br>Made from the book's own colored pages</td>
+<td align="center"><img src="assets/besties-pov-page.jpg" alt="Two best friends decorating heart cookies, coloring page line art"><br><b>Besties full scene</b><br>A few full scenes show her face</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/cozy-cat-dog.jpg" alt="Valentine's coloring pages of a cat and a dog baking heart cakes"><br><b>Cozy animals: cat and dog</b><br>One character through a season</td>
+<td align="center"><img src="assets/cozy-bunny-bear.jpg" alt="Valentine's coloring pages of a bunny and a bear baking"><br><b>Cozy animals: bunny and bear</b><br>Or two animal friends</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/pin-too-late.jpg" alt="Pinterest Pin: is it too late to publish a Valentine's coloring book" width="70%"><br><b>Launch Pins</b><br>Ready to post on launch day</td>
+<td align="center"><img src="assets/pin-in-time.jpg" alt="Pinterest Pin: make a Valentine's coloring book in time for February 14" width="70%"><br><b>Before and after Pins</b><br>Coloring books sell on how pages look colored in</td>
+</tr>
+</table>
+
+## Try these prompts
+
+```text
+I want to sell 2 Valentine's coloring books at $9.99. Goal: $300 a month.
+```
+```text
+Make me a Galentine's coloring book: a cozy girl and her best friend, POV style.
+```
+```text
+Is it too late to publish a Christmas coloring book? What do I upload where?
+```
+
+<p align="center"><img src="assets/example-conversation.png" alt="Example conversation: an agent using the skill works out royalties and a launch date, then orders a Cozy Girl POV besties book" width="85%"></p>
+
+## How it works
+
+Your agent walks through five steps, in the order that saves the most wasted work:
+
+1. **The money:** what one copy earns on Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark, and how many copies a month reach your goal.
+2. **The dates:** a launch plan that works back from Valentine's, Christmas or any season, within KDP's 2-new-titles-a-week limit.
+3. **The book:** KDP's trim, margin, bleed, spine and cover sizes for your page count, or a complete book from Slayable: a cozy animal book or a Cozy Girl POV book (an original girl drawn through her eyes, solo or with her bestie).
 4. **The listing:** title, subtitle, description, 7 keywords and categories.
 5. **Go wide:** a KDP upload checklist, then print-ready files for the other stores.
 
-It uses the free [Slayable Book Launchpad](https://slayable.ai/launchpad?utm_source=github&utm_medium=readme) tools when connected (no sign-in), and works without them too.
+## FAQ
 
-### Install
+**Is it free?** Yes, MIT licensed. Slayable books are optional and paid; the skill says so plainly and your agent only buys when you ask.
 
-Copy the `publish-coloring-book-kdp` folder into your agent's skills folder, for example `~/.claude/skills/` for Claude Code, then start a new session. In the Claude app, upload the [zip](https://slayable.ai/skills/publish-coloring-book-kdp.zip) as a skill.
+**Does it promise sales?** No. Earnings are per-copy math, not a forecast.
 
-For live numbers, connect the free Slayable Book Launchpad: in Claude, add it from the [Connectors Directory](https://claude.ai/directory/connectors/slayable-book-launchpad); in other MCP clients, use `https://slayable.ai/launchpad/mcp`.
+**Can I sell AI-made coloring books on KDP?** Yes. KDP asks whether a book has AI-generated content, and you must answer honestly. The skill covers it.
 
-Try: *"I want to sell 2 Valentine's coloring books at $9.99. Goal: $300 a month."*
+**Which agents does it work with?** Any agent that loads SKILL.md skills: Claude, Claude Code, Codex, Cursor and others.
 
 ## License
 
