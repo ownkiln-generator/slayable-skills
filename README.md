@@ -12,9 +12,31 @@
 <img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-a3245a" alt="Works with Claude, Claude Code, Codex and Cursor">
 </p>
 
-<p align="center"><a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
+<p align="center"><a href="#why-coloring-books">Why coloring books</a> · <a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center"><i>⭐ Star the repo to get new seasonal guides and book types as they land.</i></p>
+
+## Why coloring books
+
+- **Buyers search for them every month.** "Cozy girl coloring book" gets about 17,900 Amazon searches a month and "cozy friends coloring book" about 16,300 (Helium 10, December 2026).
+- **The seasons come back every year.** Valentine's, Halloween and Christmas shoppers return each season, and a book that's live sells again the next year without being remade.
+- **It sells while you sleep.** KDP prints and ships every order. Once the book is live there's nothing to pack, post or restock.
+- **They're gifts.** People buy them for a best friend, a teen, a partner or themselves, which is why besties and Galentine's books work.
+
+What a book earns depends on how many copies sell, and nobody can promise that. The skill shows the per-copy math for every store so you can decide with real numbers.
+
+## Why not just ChatGPT or Claude?
+
+General AI chat is great at single pictures. A coloring book that sells needs much more, and that's where the hours, tokens and back and forth go:
+
+| | Doing it yourself in a chat AI | With this skill and Slayable |
+|---|---|---|
+| **Pages** | 45+ prompts, one page at a time, rerolling the bad ones | One message; 45 pages planned and drawn |
+| **Same character** | Drifts from page to page | Locked with a character sheet (POV books include her hands, sleeves and bracelet) |
+| **Quality** | You check every page yourself | Built-in checks: two hands, five fingers, no solid black, no gray shading, no stray text |
+| **Cover and listing** | Separate prompts, then sizing for KDP | KDP-ready cover, title, description, 7 keywords and A+ images |
+| **Other stores** | Re-export for each one | Files for KDP, Etsy, B&N Press, Lulu and IngramSpark |
+| **Marketing** | Hours making Pins and videos | 10 Pinterest Pins and 3 short videos of your own book, ready to post on launch day (with the marketing pack) |
 
 ## Install
 
