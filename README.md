@@ -2,7 +2,9 @@
 
 <h1 align="center">Publish a Coloring Book on Amazon KDP</h1>
 
-<p align="center"><b>Send your AI agent one message. Get back the royalty math, a dated launch plan, the listing and a publish-ready coloring book.</b></p>
+<p align="center"><b>Send your AI agent one message. Get back the royalty math, a dated launch plan, the listing and a publish-ready coloring book, with files for 5 stores at once.</b></p>
+
+<p align="center">📦 <b>One book → Amazon KDP · Etsy · Barnes &amp; Noble Press · Lulu · IngramSpark</b>, all in one download</p>
 
 <p align="center">💡 Idea → 💵 Royalty math → 📅 Launch date → 🎨 The book → 🛒 KDP + 4 more stores</p>
 
@@ -12,9 +14,23 @@
 <img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-a3245a" alt="Works with Claude, Claude Code, Codex and Cursor">
 </p>
 
-<p align="center"><a href="#why-coloring-books">Why coloring books</a> · <a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
+<p align="center"><a href="#one-book-5-stores-all-at-once">5 stores</a> · <a href="#why-coloring-books">Why coloring books</a> · <a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center"><i>⭐ Star the repo to get new seasonal guides and book types as they land.</i></p>
+
+## One book, 5 stores, all at once
+
+Most tools stop at an Amazon file. Every Slayable book comes with ready-to-upload files for all five stores in one download, and the skill tells your agent the order to upload them in:
+
+| Store | What you get |
+|---|---|
+| **Amazon KDP** | 8.5 x 8.5 in interior PDF, full cover PDF (front, spine, back), listing with 7 keywords, 5 A+ images |
+| **Etsy** | Printable PDF plus an Etsy title, tags and description |
+| **Barnes & Noble Press** | Interior and cover sized to B&N's specs |
+| **Lulu** | Interior and cover for your own store and the Lulu Bookstore |
+| **IngramSpark** | Interior and cover for bookstore and library reach |
+
+Already have a KDP book of your own? The free [print-ready files tool](https://slayable.ai/launchpad#files) turns your KDP interior and cover into files for the other four stores.
 
 ## Why coloring books
 
@@ -35,7 +51,7 @@ General AI chat is great at single pictures. A coloring book that sells needs mu
 | **Same character** | Drifts from page to page | Locked with a character sheet (POV books include her hands, sleeves and bracelet) |
 | **Quality** | You check every page yourself | Built-in checks: two hands, five fingers, no solid black, no gray shading, no stray text |
 | **Cover and listing** | Separate prompts, then sizing for KDP | KDP-ready cover, title, description, 7 keywords and A+ images |
-| **Other stores** | Re-export for each one | Files for KDP, Etsy, B&N Press, Lulu and IngramSpark |
+| **Other stores** | Re-size and re-export for each store yourself | Files for all 5 stores (KDP, Etsy, B&N Press, Lulu, IngramSpark) at once |
 | **Marketing** | Hours making Pins and videos | 10 Pinterest Pins and 3 short videos of your own book, ready to post on launch day (with the marketing pack) |
 
 ## Install
