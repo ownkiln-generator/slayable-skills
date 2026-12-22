@@ -69,7 +69,7 @@ For live numbers, connect the free **Slayable Book Launchpad** (no sign-in): in 
 
 ## What your agent can make
 
-Draw it yourself with the skill's specs and checklists, or have [Slayable](https://slayable.ai/agents?utm_source=github&utm_medium=readme) make the whole book. Two kinds of book:
+Draw it yourself with the skill's specs and checklists, or have [Slayable](https://slayable.ai/agents?utm_source=github&utm_medium=readme) make the whole book. Three kinds of book:
 
 <table>
 <tr>
@@ -83,6 +83,10 @@ Draw it yourself with the skill's specs and checklists, or have [Slayable](https
 <tr>
 <td align="center"><img src="assets/flip-through.gif" alt="Flip-through of a colored Valentine's POV coloring book"><br><b>Flip-through video</b><br>Made from the book's own colored pages</td>
 <td align="center"><img src="assets/besties-pov-page.jpg" alt="Two best friends decorating heart cookies, coloring page line art"><br><b>Besties full scene</b><br>A few full scenes show her face</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/squishy-line-to-color.gif" alt="Squishy coloring page of a bao dumpling and a boba cup going from line art to colored"><br><b>Squishy bold &amp; easy</b><br>Chubby kawaii squishies, thick lines</td>
+<td align="center"><img src="assets/squishy-covers.jpg" alt="Two squishy coloring book covers, Dumpling Pals and Chubby Squishy Animals, each with six colored squishies around a bubble title"><br><b>Squishy covers</b><br>Your cast of 6 on a patterned cover</td>
 </tr>
 <tr>
 <td align="center"><img src="assets/cozy-cat-dog.jpg" alt="Valentine's coloring pages of a cat and a dog baking heart cakes"><br><b>Cozy animals: cat and dog</b><br>One character through a season</td>
@@ -103,6 +107,9 @@ I want to sell 2 Valentine's coloring books at $9.99. Goal: $300 a month.
 Make me a Galentine's coloring book: a cozy girl and her best friend, POV style.
 ```
 ```text
+Make me a squishy coloring book with cute dumplings and boba.
+```
+```text
 Is it too late to publish a Christmas coloring book? What do I upload where?
 ```
 
@@ -114,7 +121,7 @@ Your agent walks through five steps, in the order that saves the most wasted wor
 
 1. **The money:** what one copy earns on Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark, and how many copies a month reach your goal.
 2. **The dates:** a launch plan that works back from Valentine's, Christmas or any season, within KDP's 2-new-titles-a-week limit.
-3. **The book:** KDP's trim, margin, bleed, spine and cover sizes for your page count, or a complete book from Slayable: a cozy animal book or a Cozy Girl POV book (an original girl drawn through her eyes, solo or with her bestie).
+3. **The book:** KDP's trim, margin, bleed, spine and cover sizes for your page count, or a complete book from Slayable: a cozy animal book, a Cozy Girl POV book (an original girl drawn through her eyes, solo or with her bestie) or a squishy bold & easy book (a cast of 6 chubby squishies).
 4. **The listing:** title, subtitle, description, 7 keywords and categories.
 5. **Go wide:** a KDP upload checklist, then print-ready files for the other stores.
 
