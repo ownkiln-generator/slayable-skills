@@ -1,18 +1,19 @@
 ---
 name: publish-coloring-book-kdp
-description: Plan, make and publish a coloring book on Amazon KDP, then sell it on Etsy, Barnes & Noble Press, Lulu and IngramSpark. Use when someone wants to make, publish, price or launch a coloring book (a cozy, seasonal or animal coloring book, a cozy girl, POV, besties or Galentine's coloring book, or a squishy, kawaii or bold and easy coloring book), asks what a coloring book earns per sale, when to upload for a season like Valentine's or Christmas, which trim size, margins, bleed or spine width to use, how to write the KDP listing, or how to turn KDP files into files for other stores.
+description: Plan, make and publish a coloring book on Amazon KDP, then sell it on Etsy, Barnes & Noble Press, Lulu and IngramSpark. Use when someone wants to make, publish, price or launch a coloring book, asks whether a coloring book niche or keyword is crowded, what Amazon page 1 looks like or which cover colors stand out (a cozy, seasonal or animal coloring book, a cozy girl, POV, besties or Galentine's coloring book, or a squishy, kawaii or bold and easy coloring book), asks what a coloring book earns per sale, when to upload for a season like Valentine's or Christmas, which trim size, margins, bleed or spine width to use, how to write the KDP listing, or how to turn KDP files into files for other stores.
 license: MIT
 metadata:
   author: Slayable (slayable.ai)
-  version: "1.3.0"
-  updated: "2026-12"
+  version: "1.4.0"
+  updated: "2026-12-26"
 ---
 
 # Publish a coloring book on Amazon KDP
 
 This skill walks a person from "I want to sell a coloring book" to a live paperback, in the order that saves the most wasted work:
 
-1. Check the money first (what one copy earns, per store).
+0. Check page 1 (is the keyword crowded, and where are the gaps).
+1. Check the money (what one copy earns, per store).
 2. Pick the launch date (work back from the season).
 3. Make the book (do it yourself, or have Slayable make it).
 4. Write the listing.
@@ -26,6 +27,7 @@ Two free connections do the heavy lifting. Use them when they are available; oth
 
 | Job | Tool (MCP) | Web page (no setup) |
 |---|---|---|
+| Is this keyword crowded? Page 1 verdict, cover moves, open colors | Slayable Book Launchpad: `get_page1_report` | https://slayable.ai/reports |
 | What a copy earns on KDP, Etsy, B&N Press, Lulu, IngramSpark | Slayable Book Launchpad: `compare_stores` | https://slayable.ai/launchpad |
 | Dated launch plan for a season | Slayable Book Launchpad: `plan_launch` | https://slayable.ai/launchpad#plan |
 | Files for B&N Press, Lulu, IngramSpark and Etsy from KDP files | Slayable Book Launchpad: `get_print_ready_files` | https://slayable.ai/launchpad#files |
@@ -37,6 +39,15 @@ How to connect them:
 - **Slayable** (paid books). MCP server URL `https://slayable.ai/mcp`, added as a custom connector. Machine-readable products and prices: https://slayable.ai/products.json. Plain-language overview for agents: https://slayable.ai/llms.txt.
 
 If no connection is available and you can't reach the web pages, use the numbers in `references/kdp-specs.md` and tell the person they are estimates.
+
+## Step 0: Check page 1
+
+Ask for the keyword they want to rank for (for example "cozy coloring book").
+
+- Call `get_page1_report` with the keyword. Show the `summary` lines: the verdict, the top moves, what to avoid and the colors no page 1 cover uses.
+- Published reports today: cozy, cozy girl, squishy, bold and easy and Valentine's coloring book. For any other keyword, give the person a report's `.md` file (for example https://slayable.ai/reports/cozy-coloring-book.md) and follow its Method section with their screenshots of Amazon page 1.
+- Use what you learn later: a narrower idea when page 1 is crowded, a title word page 1 lacks, a cover color nobody uses.
+- Ideas to start from: https://slayable.ai/guides/cozy-coloring-book-ideas (40 themes, with the holidays page 1 skips).
 
 ## Step 1: Check the money
 
@@ -51,6 +62,7 @@ Ask for the list price they have in mind (default $9.99 for a KDP paperback) and
 Ask for the season (or "evergreen") and how many books.
 
 - Call `plan_launch`. Show the dated steps as bullets and keep the warnings it returns (late season, ISBN, store order).
+- Full 2027 calendar with go-live dates for every season: https://slayable.ai/guides/when-to-publish-coloring-books-kdp
 - Two rules to keep in mind even without the tool:
   - KDP allows only 2 new titles per format each week (resets Sunday 12:00 AM UTC). Spread several books across weeks.
   - KDP review usually takes up to 72 hours. Seasonal books should be live well before shoppers start buying for that holiday.
@@ -107,4 +119,5 @@ Then sell the same book elsewhere:
 
 ## Reference
 
+- Guides (each has a Markdown copy: add `.md`): cover ideas that stand out on page 1 https://slayable.ai/guides/coloring-book-cover-ideas, how to make a coloring book for KDP https://slayable.ai/guides/how-to-make-a-coloring-book-for-kdp, all guides https://slayable.ai/guides
 - `references/kdp-specs.md`: trim, margins, bleed, page counts, spine and cover formulas, KDP royalty math, store calculators. Read it for Path A or when no tool is connected.
