@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.jpg" alt="Ask your AI for a coloring book and get one you can sell: a free skill that checks page 1, does the money math, dates the launch and writes the listing" width="100%"></p>
+<p align="center"><img src="assets/hero.jpg" alt="From one idea to a book ready to sell on Amazon: a free skill for Claude, Codex, Cursor, Grok and Muse, shown with lifestyle photos of Cozy Cat Summer, Slow Mornings and Cozy Dog Valentine" width="100%"></p>
 
 <h1 align="center">Publish a Coloring Book on Amazon KDP</h1>
 
@@ -11,7 +11,7 @@
 <p align="center">
 <a href="https://github.com/ownkiln-generator/slayable-skills/stargazers"><img src="https://img.shields.io/github/stars/ownkiln-generator/slayable-skills?style=flat&color=a3245a" alt="GitHub stars"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-a3245a" alt="MIT license"></a>
-<img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-a3245a" alt="Works with Claude, Claude Code, Codex and Cursor">
+<img src="https://img.shields.io/badge/works%20with-Claude%20%C2%B7%20Codex%20%C2%B7%20Cursor%20%C2%B7%20Grok%20%C2%B7%20Muse-a3245a" alt="Works with Claude, Claude Code, Codex, Cursor, Grok and Muse">
 </p>
 
 <p align="center"><a href="#one-book-5-stores-all-at-once">5 stores</a> · <a href="#why-coloring-books">Why coloring books</a> · <a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
@@ -22,7 +22,7 @@
 
 Before any money math, your agent checks what Amazon page 1 looks like for your keyword: the verdict, the cover moves that stand out, what to avoid and the colors no page 1 cover uses. It uses the free Page 1 Reports (cozy, cozy girl, squishy, bold and easy, Valentine's), and their method works on any keyword with your own page 1 screenshots.
 
-<p align="center"><img src="assets/page1-check.gif" alt="Animated page 1 check for valentines coloring book: page 1 is pastel pink and red, and the same sample cover goes from blending in to standing out with a wine or raspberry title band" width="100%"></p>
+<p align="center"><img src="assets/page1-check.gif" alt="Animated page 1 check for cozy coloring book: page 1 is all pastel, 2 of 47 titles name an animal and there are no Valentine's or Easter books, so Cozy Dog Valentine fills the gap" width="100%"></p>
 
 ## One book, 5 stores, all at once
 
@@ -40,16 +40,22 @@ Already have a KDP book of your own? The free [print-ready files tool](https://s
 
 ## Why coloring books
 
-- **Buyers search for them every month.** "Cozy girl coloring book" gets about 17,900 Amazon searches a month and "cozy friends coloring book" about 16,300 (Helium 10, December 2026).
+<p align="center"><img src="assets/why-cozy.gif" alt="Cozy sells all year: real Slayable covers grouped by summer, Valentine's, fall and winter, with 24 of 47 page 1 books at 1,000+ reviews and Pinterest searches for cozy coloring pages up 30% year over year" width="100%"></p>
+
+- **Cozy sells all year.** 24 of 47 books on Amazon page 1 for "cozy coloring book" have 1,000+ reviews, and Pinterest searches for "cozy coloring pages" are up 30% year over year. Page 1 has no books for Valentine's, Easter, Mother's Day or Thanksgiving (Slayable Page 1 Report, Pinterest Trends).
+
+- **Buyers search for them every month.** "Cozy girl coloring book" gets about 17,900 Amazon searches a month and "cozy friends coloring book" about 16,300 (Helium 10).
 - **The seasons come back every year.** Valentine's, Halloween and Christmas shoppers return each season, and a book that's live sells again the next year without being remade.
 - **It sells while you sleep.** KDP prints and ships every order. Once the book is live there's nothing to pack, post or restock.
 - **They're gifts.** People buy them for a best friend, a teen, a partner or themselves, which is why besties and Galentine's books work.
 
 What a book earns depends on how many copies sell, and nobody can promise that. The skill shows the per-copy math for every store so you can decide with real numbers.
 
-## Why not just ChatGPT or Claude?
+## Why not just ChatGPT, Claude or Grok?
 
-General AI chat is great at single pictures. A coloring book that sells needs much more, and that's where the hours, tokens and back and forth go:
+<p align="center"><img src="assets/vs-prompting.jpg" alt="Stop burning AI credits on redos: prompting page by page means 45+ image prompts and paid redos when the character drifts, while Slayable plans 45 scenes, keeps the same character and includes edits" width="100%"></p>
+
+General AI chat is great at single pictures. A coloring book that sells needs 45+ of them with the same character, and every redo costs credits and tokens. Save those for planning and selling:
 
 | | Doing it yourself in a chat AI | With this skill and Slayable |
 |---|---|---|
@@ -62,7 +68,7 @@ General AI chat is great at single pictures. A coloring book that sells needs mu
 
 ## Install
 
-Paste this into Claude, Claude Code, Codex or any agent that uses skills:
+Paste this into Claude, Claude Code, Codex, Cursor, Grok, Muse or any agent that uses skills:
 
 ```text
 Help me install this skill: https://github.com/ownkiln-generator/slayable-skills
@@ -138,17 +144,17 @@ Your agent walks through six steps, in the order that saves the most wasted work
 
 **2. The dates.** A launch plan that works back from Valentine's, Easter, Christmas or any season, within KDP's 2-new-titles-a-week limit.
 
-<p align="center"><img src="assets/launch-plan.gif" alt="Easter 2027 plan: upload Sun Feb 7, live on Amazon Wed Feb 10, 46 days selling, Easter Sun Mar 28" width="85%"></p>
+<p align="center"><img src="assets/launch-plan.gif" alt="Easter plan next to Cozy Bunny Spring: upload Sun Feb 7, live on Amazon Wed Feb 10, 46 days selling, Easter Sun Mar 28" width="85%"></p>
 
 **3. The book.** KDP's trim, margin, bleed, spine and cover sizes for your page count. Or a finished book from Slayable: a cozy animal book, a Cozy Girl POV book (solo or with her bestie) or a squishy bold & easy book.
 
-<p align="center"><img src="assets/the-book.gif" alt="A Sweetheart Days page going from line art to colored, then lifestyle photos and the A+ image of the same book" width="85%"></p>
+<p align="center"><img src="assets/the-book.gif" alt="A Cozy Dog Valentine page going from line art to colored, then lifestyle photos of Cozy Cat Summer and Slow Mornings and the Cozy Dog Valentine A+ image" width="85%"></p>
 
 **4. The listing.** Title, subtitle, description, 7 keywords and categories.
 
 **5. Go wide.** A KDP upload checklist, then print-ready files for the other stores.
 
-<p align="center"><img src="assets/five-stores.gif" alt="One book with its listing, then upload files for Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark" width="85%"></p>
+<p align="center"><img src="assets/five-stores.gif" alt="Cozy Cat Summer with its listing, then upload files for Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark" width="85%"></p>
 
 ## FAQ
 
@@ -158,7 +164,7 @@ Your agent walks through six steps, in the order that saves the most wasted work
 
 **Can I sell AI-made coloring books on KDP?** Yes. KDP asks whether a book has AI-generated content, and you must answer honestly. The skill covers it.
 
-**Which agents does it work with?** Any agent that loads SKILL.md skills: Claude, Claude Code, Codex, Cursor and others.
+**Which agents does it work with?** Any agent that loads SKILL.md skills: Claude, Claude Code, Codex, Cursor, Grok, Muse and others.
 
 ## License
 
