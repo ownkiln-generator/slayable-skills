@@ -6,7 +6,7 @@
 
 <p align="center">📦 <b>One book → Amazon KDP · Etsy · Barnes &amp; Noble Press · Lulu · IngramSpark</b>, all in one download</p>
 
-<p align="center">💡 Idea → 💵 Royalty math → 📅 Launch date → 🎨 The book → 🛒 KDP + 4 more stores</p>
+<p align="center">🔎 Page 1 check → 💵 Royalty math → 📅 Launch date → 🎨 The book → 🛒 KDP + 4 more stores</p>
 
 <p align="center">
 <a href="https://github.com/ownkiln-generator/slayable-skills/stargazers"><img src="https://img.shields.io/github/stars/ownkiln-generator/slayable-skills?style=flat&color=a3245a" alt="GitHub stars"></a>
@@ -17,6 +17,12 @@
 <p align="center"><a href="#one-book-5-stores-all-at-once">5 stores</a> · <a href="#why-coloring-books">Why coloring books</a> · <a href="#install">Install</a> · <a href="#what-your-agent-can-make">Gallery</a> · <a href="#try-these-prompts">Prompts</a> · <a href="#how-it-works">How it works</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center"><i>⭐ Star the repo to get new seasonal guides and book types as they land.</i></p>
+
+## New in 1.4.0: check page 1 first
+
+Before any money math, your agent checks what Amazon page 1 looks like for your keyword: the verdict, the cover moves that stand out, what to avoid and the colors no page 1 cover uses. It uses the free Page 1 Reports (cozy, cozy girl, squishy, bold and easy, Valentine's), and their method works on any keyword with your own page 1 screenshots.
+
+<p align="center"><img src="assets/page1-check.gif" alt="Animated page 1 check for cozy coloring book: page 1 is pastel, and the same sample cover moves from a pastel background that blends in to cobalt and navy that stand out" width="100%"></p>
 
 ## One book, 5 stores, all at once
 
@@ -101,6 +107,9 @@ Draw it yourself with the skill's specs and checklists, or have [Slayable](https
 ## Try these prompts
 
 ```text
+Is "cozy coloring book" too crowded? What cover would stand out?
+```
+```text
 I want to sell 2 Valentine's coloring books at $9.99. Goal: $300 a month.
 ```
 ```text
@@ -117,8 +126,9 @@ Is it too late to publish a Christmas coloring book? What do I upload where?
 
 ## How it works
 
-Your agent walks through five steps, in the order that saves the most wasted work:
+Your agent walks through six steps, in the order that saves the most wasted work:
 
+0. **The niche:** what Amazon page 1 looks like for your keyword, where the gaps are and which cover colors nobody uses.
 1. **The money:** what one copy earns on Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark, and how many copies a month reach your goal.
 2. **The dates:** a launch plan that works back from Valentine's, Christmas or any season, within KDP's 2-new-titles-a-week limit.
 3. **The book:** KDP's trim, margin, bleed, spine and cover sizes for your page count, or a complete book from Slayable: a cozy animal book, a Cozy Girl POV book (an original girl drawn through her eyes, solo or with her bestie) or a squishy bold & easy book (a cast of 6 chubby squishies).
