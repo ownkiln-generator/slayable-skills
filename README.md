@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.jpg" alt="Slayable skills: publish a coloring book with one message to your AI agent" width="100%"></p>
+<p align="center"><img src="assets/hero.jpg" alt="Ask your AI for a coloring book and get one you can sell: a free skill that checks page 1, does the money math, dates the launch and writes the listing" width="100%"></p>
 
 <h1 align="center">Publish a Coloring Book on Amazon KDP</h1>
 
@@ -22,7 +22,7 @@
 
 Before any money math, your agent checks what Amazon page 1 looks like for your keyword: the verdict, the cover moves that stand out, what to avoid and the colors no page 1 cover uses. It uses the free Page 1 Reports (cozy, cozy girl, squishy, bold and easy, Valentine's), and their method works on any keyword with your own page 1 screenshots.
 
-<p align="center"><img src="assets/page1-check.gif" alt="Animated page 1 check for cozy coloring book: page 1 is pastel, and the same sample cover moves from a pastel background that blends in to cobalt and navy that stand out" width="100%"></p>
+<p align="center"><img src="assets/page1-check.gif" alt="Animated page 1 check for valentines coloring book: page 1 is pastel pink and red, and the same sample cover goes from blending in to standing out with a wine or raspberry title band" width="100%"></p>
 
 ## One book, 5 stores, all at once
 
@@ -126,14 +126,29 @@ Is it too late to publish a Christmas coloring book? What do I upload where?
 
 ## How it works
 
+<p align="center"><img src="assets/how-it-works.gif" alt="The whole flow in one loop: page 1 check, earnings per copy on 5 stores, launch date, the finished book and files for 5 stores" width="100%"></p>
+
 Your agent walks through six steps, in the order that saves the most wasted work:
 
-0. **The niche:** what Amazon page 1 looks like for your keyword, where the gaps are and which cover colors nobody uses.
-1. **The money:** what one copy earns on Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark, and how many copies a month reach your goal.
-2. **The dates:** a launch plan that works back from Valentine's, Christmas or any season, within KDP's 2-new-titles-a-week limit.
-3. **The book:** KDP's trim, margin, bleed, spine and cover sizes for your page count, or a complete book from Slayable: a cozy animal book, a Cozy Girl POV book (an original girl drawn through her eyes, solo or with her bestie) or a squishy bold & easy book (a cast of 6 chubby squishies).
-4. **The listing:** title, subtitle, description, 7 keywords and categories.
-5. **Go wide:** a KDP upload checklist, then print-ready files for the other stores.
+**0. The niche.** What Amazon page 1 looks like for your keyword, where the gaps are and which cover colors nobody uses. You get a verdict and 3 moves.
+
+**1. The money.** What one copy earns on Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark, and how many copies a month reach your goal.
+
+<p align="center"><img src="assets/royalties.gif" alt="Earnings per copy at $14.99: Lulu $7.25, Amazon KDP $6.15, Etsy printable $4.97, B&N Press $3.74 estimate, IngramSpark $2.97 estimate" width="85%"></p>
+
+**2. The dates.** A launch plan that works back from Valentine's, Easter, Christmas or any season, within KDP's 2-new-titles-a-week limit.
+
+<p align="center"><img src="assets/launch-plan.gif" alt="Easter 2027 plan: upload Sun Feb 7, live on Amazon Wed Feb 10, 46 days selling, Easter Sun Mar 28" width="85%"></p>
+
+**3. The book.** KDP's trim, margin, bleed, spine and cover sizes for your page count. Or a finished book from Slayable: a cozy animal book, a Cozy Girl POV book (solo or with her bestie) or a squishy bold & easy book.
+
+<p align="center"><img src="assets/the-book.gif" alt="A Sweetheart Days page going from line art to colored, then lifestyle photos and the A+ image of the same book" width="85%"></p>
+
+**4. The listing.** Title, subtitle, description, 7 keywords and categories.
+
+**5. Go wide.** A KDP upload checklist, then print-ready files for the other stores.
+
+<p align="center"><img src="assets/five-stores.gif" alt="One book with its listing, then upload files for Amazon KDP, Etsy, B&N Press, Lulu and IngramSpark" width="85%"></p>
 
 ## FAQ
 
